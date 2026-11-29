@@ -463,11 +463,14 @@
         }
       }
     ],
-    "B_test": null,
+    "B_test": 0.02725127671435134,
     "qcnn": {
       "val_bal_acc": 0.7354651162790697,
       "n_finalists": 6,
-      "winner": "5L [8\u21928\u21924\u21922\u21921\u21921] U_15+U_15+U_13+U_13+U_gate | 68 params | 36 2q"
+      "winner": "5L [8\u21928\u21924\u21922\u21921\u21921] U_15+U_15+U_13+U_13+U_gate | 68 params | 36 2q",
+      "test_mean": 0.6654,
+      "test_sd": 0.04,
+      "test_n": 5
     }
   },
   "dermamnist": {
@@ -701,11 +704,14 @@
         }
       }
     ],
-    "B_test": null,
+    "B_test": 0.04427403002446399,
     "qcnn": {
       "val_bal_acc": 0.30250457077154963,
       "n_finalists": 6,
-      "winner": "1L [8\u21924] U_9 | 16 params | 12 2q"
+      "winner": "1L [8\u21924] U_9 | 16 params | 12 2q",
+      "test_mean": 0.257,
+      "test_sd": 0.0082,
+      "test_n": 5
     }
   },
   "retinamnist": {
@@ -939,11 +945,14 @@
         }
       }
     ],
-    "B_test": null,
+    "B_test": 0.07036046584533005,
     "qcnn": {
       "val_bal_acc": 0.4013278388278388,
       "n_finalists": 6,
-      "winner": "4L [8\u21924\u21924\u21922\u21922] U_14+U_9+U_SO4+U_TTN | 78 params | 27 2q"
+      "winner": "4L [8\u21924\u21924\u21922\u21922] U_14+U_9+U_SO4+U_TTN | 78 params | 27 2q",
+      "test_mean": 0.2626,
+      "test_sd": 0.0185,
+      "test_n": 5
     }
   }
 }

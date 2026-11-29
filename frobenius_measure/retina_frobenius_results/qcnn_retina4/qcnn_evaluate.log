@@ -1,0 +1,18 @@
+# Recovered from the PBS job stdout (job.out) of the original Lengau run.
+# Stage 2c of run_pipeline.sh did not redirect qcnn_evaluate.py to a file, so
+# this log was reconstructed verbatim from the scheduler's captured output.
+# CHPC Lengau was decommissioned on 1 December 2026; job.out is unrecoverable.
+====================================================================
+ genome  : 4L [8->4->4->2->2] U_14+U_9+U_SO4+U_TTN | 78 params | 27 2q
+ encoder : layers=41 params=174 2q=54 (cry=14)
+ data    : retina4 | 4 classes | chance = 0.250
+--------------------------------------------------------------------
+  QCNN TEST balanced accuracy : 0.2626 +/- 0.0185 (n=5)
+  per-class recall (seed 0)   : [0.431, 0.13, 0.239, 0.273]
+  linear probe on same states : 0.4471
+  linear probe on raw targets : 0.4557
+--------------------------------------------------------------------
+  vs chance                   : +0.0126
+  vs linear-on-encoded-states : -0.1846   below
+  vs linear-on-raw-targets    : -0.1931   below
+====================================================================
