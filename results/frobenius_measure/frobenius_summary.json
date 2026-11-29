@@ -463,7 +463,7 @@
         }
       }
     ],
-    "B_test": 0.02725127671435134,
+    "B_test": null,
     "qcnn": {
       "val_bal_acc": 0.7354651162790697,
       "n_finalists": 6,
@@ -701,7 +701,7 @@
         }
       }
     ],
-    "B_test": 0.04427403002446399,
+    "B_test": null,
     "qcnn": {
       "val_bal_acc": 0.30250457077154963,
       "n_finalists": 6,
@@ -939,7 +939,7 @@
         }
       }
     ],
-    "B_test": 0.07036046584533005,
+    "B_test": null,
     "qcnn": {
       "val_bal_acc": 0.4013278388278388,
       "n_finalists": 6,
