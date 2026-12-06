@@ -1,0 +1,11 @@
+{
+  "n_qubits": 8,
+  "layers": [
+    {
+      "conv": "U_13",
+      "pattern": "brick",
+      "pool": 1,
+      "pool_type": "pool_ansatz"
+    }
+  ]
+}
