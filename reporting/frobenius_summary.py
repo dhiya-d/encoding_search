@@ -45,7 +45,7 @@ import statistics as st
 import numpy as np
 
 # dataset -> (folder name, seed-folder prefix, QCNN folder name or None)
-DATASETS = {"bloodmnist": ("blood", "blo", None),
+DATASETS = {"bloodmnist": ("blood", "blo", "qcnn_blood"),
             "breastmnist": ("breast", "b", "qcnn_breast"),
             "dermamnist": ("derma", "der", "qcnn_derma"),
             "retinamnist": ("retina", "r", "qcnn_retina4")}

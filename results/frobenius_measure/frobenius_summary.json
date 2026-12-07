@@ -230,7 +230,15 @@
         }
       }
     ],
-    "B_test": null
+    "B_test": null,
+    "qcnn": {
+      "val_bal_acc": 0.6131449995823216,
+      "n_finalists": 6,
+      "winner": "1L [8\u21924] U_13 | 50 params | 22 2q",
+      "test_mean": 0.6132,
+      "test_sd": 0.0122,
+      "test_n": 5
+    }
   },
   "breastmnist": {
     "classes": 2,
