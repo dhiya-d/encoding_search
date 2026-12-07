@@ -1,0 +1,97 @@
+{
+  "dataset": "dermamnist",
+  "mode": "centered",
+  "centered": true,
+  "whitened": false,
+  "genome": [
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 3,
+      "step": 1,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 3,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 3,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    }
+  ],
+  "gate_count": 31,
+  "holdout_fidelity": 0.9470565398189292,
+  "holdout_retention": 0.9861780224011397,
+  "holdout_auc": 0.6621889386322465,
+  "holdout_bal_acc": 0.2744379870410464,
+  "holdout_ceiling_auc": 0.6714699816772972,
+  "objective": "fidelity",
+  "selection_rule": "cheapest within 0.01 of best fidelity (0.952)"
+}

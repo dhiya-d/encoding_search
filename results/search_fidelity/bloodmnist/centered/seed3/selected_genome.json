@@ -1,0 +1,108 @@
+{
+  "dataset": "bloodmnist",
+  "mode": "centered",
+  "centered": true,
+  "whitened": false,
+  "genome": [
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 3,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 1,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 3,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 2,
+      "step": 1,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    }
+  ],
+  "gate_count": 38,
+  "holdout_fidelity": 0.8375834467031388,
+  "holdout_retention": 0.9947231943714072,
+  "holdout_auc": 0.8707301587301586,
+  "holdout_bal_acc": 0.6199999999999999,
+  "holdout_ceiling_auc": 0.8753492063492063,
+  "objective": "fidelity",
+  "selection_rule": "cheapest within 0.01 of best fidelity (0.838)"
+}

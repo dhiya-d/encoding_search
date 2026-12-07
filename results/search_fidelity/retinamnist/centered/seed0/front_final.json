@@ -1,0 +1,1286 @@
+{
+  "dataset": "retinamnist",
+  "mode": "centered",
+  "ceiling": {
+    "C": 10.0,
+    "auc": 0.6112821720372013,
+    "auc_std": 0.029880355187485726,
+    "bal_acc": 0.33140641006740074,
+    "bal_acc_std": 0.05529168079021894,
+    "all_C": {
+      "0.1": {
+        "auc": 0.5569816581792634,
+        "auc_std": 0.03487455299736916,
+        "bal_acc": 0.2183613445378151,
+        "bal_acc_std": 0.02153800938938019
+      },
+      "1.0": {
+        "auc": 0.5870231226517284,
+        "auc_std": 0.025562923359347477,
+        "bal_acc": 0.31869435088475334,
+        "bal_acc_std": 0.03624421636534304
+      },
+      "10.0": {
+        "auc": 0.6112821720372013,
+        "auc_std": 0.029880355187485726,
+        "bal_acc": 0.33140641006740074,
+        "bal_acc_std": 0.05529168079021894
+      },
+      "100.0": {
+        "auc": 0.6107873768089565,
+        "auc_std": 0.03130929006738687,
+        "bal_acc": 0.3245197363695816,
+        "bal_acc_std": 0.045589693813599515
+      }
+    },
+    "kernel_stats": {
+      "offdiag_mean": 0.2605478566930012,
+      "offdiag_std": 0.23197576536910902,
+      "offdiag_min": 3.5364177829282684e-12,
+      "offdiag_max": 0.9998641613353876
+    }
+  },
+  "front": [
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.8925905480847011,
+      "auc": 0.545624688973092,
+      "auc_std": 0.025878631104779278,
+      "bal_acc": 0.2525771253170634,
+      "fid_mean": 0.6430134631609622,
+      "fid_median": 0.6517262776513927,
+      "n2q": 4,
+      "n_params": 16,
+      "gen": 3
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9234881347590476,
+      "auc": 0.5645118328660942,
+      "auc_std": 0.04764813448225991,
+      "bal_acc": 0.24499188204296565,
+      "fid_mean": 0.6929669464845452,
+      "fid_median": 0.7141325132781927,
+      "n2q": 8,
+      "n_params": 24,
+      "gen": 13
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.937889457310746,
+      "auc": 0.5733151045957048,
+      "auc_std": 0.035568739358117156,
+      "bal_acc": 0.282869409572196,
+      "fid_mean": 0.7014255603993249,
+      "fid_median": 0.7016157224630553,
+      "n2q": 11,
+      "n_params": 24,
+      "gen": 12
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9296503847959404,
+      "auc": 0.5682787064532824,
+      "auc_std": 0.031888646007800545,
+      "bal_acc": 0.2766055788037212,
+      "fid_mean": 0.7454672648579452,
+      "fid_median": 0.7621312650615298,
+      "n2q": 12,
+      "n_params": 24,
+      "gen": 12
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.92988852604513,
+      "auc": 0.5684242779533386,
+      "auc_std": 0.019055911327895574,
+      "bal_acc": 0.28267148829842326,
+      "fid_mean": 0.7943665954238144,
+      "fid_median": 0.8007116642655622,
+      "n2q": 16,
+      "n_params": 32,
+      "gen": 14
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9355928046689491,
+      "auc": 0.5719112017804122,
+      "auc_std": 0.022102640398423513,
+      "bal_acc": 0.29440194566355554,
+      "fid_mean": 0.8036472582809511,
+      "fid_median": 0.8069836136027615,
+      "n2q": 19,
+      "n_params": 40,
+      "gen": 14
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9813462318214949,
+      "auc": 0.5998794561083662,
+      "auc_std": 0.022961880570687574,
+      "bal_acc": 0.2680169598203654,
+      "fid_mean": 0.8284311361806228,
+      "fid_median": 0.8295570341941659,
+      "n2q": 20,
+      "n_params": 40,
+      "gen": 14
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9483494046186383,
+      "auc": 0.5797090839054678,
+      "auc_std": 0.02998977326677339,
+      "bal_acc": 0.282516462725441,
+      "fid_mean": 0.8429013606712908,
+      "fid_median": 0.8497595383573098,
+      "n2q": 23,
+      "n_params": 40,
+      "gen": 14
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 2,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9834581829885627,
+      "auc": 0.6011704542050079,
+      "auc_std": 0.03222085380593817,
+      "bal_acc": 0.2931636406249409,
+      "fid_mean": 0.8734296977074366,
+      "fid_median": 0.8759852779224172,
+      "n2q": 24,
+      "n_params": 48,
+      "gen": 14
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9902245047907157,
+      "auc": 0.6053065860929306,
+      "auc_std": 0.030209169892373027,
+      "bal_acc": 0.3228688236428175,
+      "fid_mean": 0.875002859094958,
+      "fid_median": 0.8798206599636851,
+      "n2q": 27,
+      "n_params": 48,
+      "gen": 15
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 2,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.966694466551449,
+      "auc": 0.5909230932099133,
+      "auc_std": 0.028138585556503476,
+      "bal_acc": 0.3226344802428394,
+      "fid_mean": 0.8767698847707126,
+      "fid_median": 0.8814912743170699,
+      "n2q": 28,
+      "n_params": 48,
+      "gen": 12
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9998669328614014,
+      "auc": 0.6112008304676919,
+      "auc_std": 0.04167169756970897,
+      "bal_acc": 0.3301171953261737,
+      "fid_mean": 0.8784601522769633,
+      "fid_median": 0.8848104183824637,
+      "n2q": 29,
+      "n_params": 48,
+      "gen": 11
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 2,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.964476085996083,
+      "auc": 0.5895670367256242,
+      "auc_std": 0.031234552784295908,
+      "bal_acc": 0.3106248086279046,
+      "fid_mean": 0.8942769822560374,
+      "fid_median": 0.898745512348172,
+      "n2q": 32,
+      "n_params": 56,
+      "gen": 11
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 2,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 4,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9831847711267733,
+      "auc": 0.6010033224082726,
+      "auc_std": 0.021695904048236975,
+      "bal_acc": 0.2790360705685783,
+      "fid_mean": 0.8984020587626731,
+      "fid_median": 0.9011465636228069,
+      "n2q": 36,
+      "n_params": 64,
+      "gen": 15
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 2,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 1.018300047118642,
+      "auc": 0.6224686645882679,
+      "auc_std": 0.03485165751349143,
+      "bal_acc": 0.3274193685571395,
+      "fid_mean": 0.8991299101100756,
+      "fid_median": 0.8993644008062522,
+      "n2q": 38,
+      "n_params": 64,
+      "gen": 15
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 2,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.942005865865145,
+      "auc": 0.5758313917578303,
+      "auc_std": 0.024520449412020532,
+      "bal_acc": 0.3018907468520472,
+      "fid_mean": 0.9048265689387216,
+      "fid_median": 0.9072046983378719,
+      "n2q": 42,
+      "n_params": 64,
+      "gen": 15
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 2,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9897636538481106,
+      "auc": 0.6050248761277497,
+      "auc_std": 0.01851073883179676,
+      "bal_acc": 0.3010807561891153,
+      "fid_mean": 0.911926110163407,
+      "fid_median": 0.9129299755965851,
+      "n2q": 45,
+      "n_params": 72,
+      "gen": 10
+    },
+    {
+      "genome": [
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 2,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 3,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 1
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CZ_ring",
+          "stride": 1,
+          "step": 1,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        },
+        {
+          "kind": "ent",
+          "gate": "CNOT_ring",
+          "stride": 1,
+          "step": 2,
+          "offset": 0
+        },
+        {
+          "kind": "rot",
+          "gate": "RY"
+        }
+      ],
+      "retention": 0.9707433733267802,
+      "auc": 0.593398117737914,
+      "auc_std": 0.03418601955995179,
+      "bal_acc": 0.318671679197995,
+      "fid_mean": 0.9156234488751303,
+      "fid_median": 0.9202234939458933,
+      "n2q": 46,
+      "n_params": 72,
+      "gen": 14
+    }
+  ]
+}

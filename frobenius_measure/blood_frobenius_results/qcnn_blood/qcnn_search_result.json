@@ -1,0 +1,646 @@
+{
+  "args": {
+    "data": "encoded/blood_seed0",
+    "pop": 12,
+    "gen": 10,
+    "min_layers": 1,
+    "max_layers": 6,
+    "target_qubits": 4,
+    "free_pooling": false,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch_size": 32,
+    "l1_gate": 0.0005,
+    "l2_param": 0.001,
+    "use_head": true,
+    "pareto": false,
+    "p_crossover": 0.6,
+    "final_epochs": 100,
+    "seed": 0,
+    "device": "auto",
+    "outdir": "experiments/qcnn_blood"
+  },
+  "meta": {
+    "encoder_genome": {
+      "n_qubits": 8,
+      "layers": [
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              5,
+              "cz"
+            ],
+            [
+              1,
+              7,
+              "cnot"
+            ],
+            [
+              7,
+              6,
+              "cnot"
+            ],
+            [
+              4,
+              5,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              0,
+              7,
+              "cnot"
+            ],
+            [
+              7,
+              2,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              0,
+              "cz"
+            ],
+            [
+              3,
+              1,
+              "cry"
+            ],
+            [
+              2,
+              0,
+              "cz"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              5,
+              "cz"
+            ],
+            [
+              1,
+              7,
+              "cnot"
+            ],
+            [
+              7,
+              6,
+              "cnot"
+            ],
+            [
+              4,
+              5,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              5,
+              "cz"
+            ],
+            [
+              1,
+              7,
+              "cnot"
+            ],
+            [
+              7,
+              6,
+              "cnot"
+            ],
+            [
+              4,
+              5,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              0,
+              7,
+              "cnot"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              0,
+              "cz"
+            ],
+            [
+              3,
+              1,
+              "cry"
+            ],
+            [
+              2,
+              0,
+              "cz"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              0,
+              "cz"
+            ],
+            [
+              3,
+              1,
+              "cry"
+            ],
+            [
+              2,
+              0,
+              "cz"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              5,
+              "cz"
+            ],
+            [
+              1,
+              7,
+              "cnot"
+            ],
+            [
+              7,
+              6,
+              "cnot"
+            ],
+            [
+              4,
+              5,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              4,
+              6,
+              "cry"
+            ],
+            [
+              6,
+              1,
+              "cnot"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              0,
+              1,
+              "cry"
+            ],
+            [
+              6,
+              0,
+              "cry"
+            ],
+            [
+              7,
+              5,
+              "cnot"
+            ]
+          ]
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              1,
+              3,
+              "cry"
+            ],
+            [
+              3,
+              2,
+              "cry"
+            ],
+            [
+              7,
+              1,
+              "cnot"
+            ]
+          ]
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              0,
+              "cnot"
+            ],
+            [
+              4,
+              1,
+              "cry"
+            ],
+            [
+              4,
+              2,
+              "cz"
+            ],
+            [
+              7,
+              1,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              7,
+              1,
+              "cz"
+            ],
+            [
+              4,
+              1,
+              "cry"
+            ],
+            [
+              5,
+              3,
+              "cry"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "rot"
+        },
+        {
+          "type": "ent",
+          "pairs": [
+            [
+              1,
+              4,
+              "cry"
+            ],
+            [
+              2,
+              4,
+              "cnot"
+            ]
+          ]
+        },
+        {
+          "type": "rot"
+        }
+      ]
+    },
+    "encoder_summary": "layers=31 params=146 2q=45 (cry=18)",
+    "data_dir": "bloodmnist",
+    "channel": "gray",
+    "size": 16,
+    "center": true,
+    "merge": "none",
+    "n_classes": 8,
+    "n_qubits": 8,
+    "chance": 0.125,
+    "fit_steps": 400,
+    "restarts": 3,
+    "seed": 0,
+    "train_n": 11959,
+    "train_mean_frobenius": 0.3932259976863861,
+    "val_n": 1712,
+    "val_mean_frobenius": 0.39634233713150024,
+    "test_n": 3421,
+    "test_mean_frobenius": 0.39398208260536194
+  },
+  "log": [
+    {
+      "gen": 0,
+      "best_bal_acc": 0.6266835806909714,
+      "best_fitness": 0.5376835806909714,
+      "best_gates": 22,
+      "best_params": 78,
+      "best_layers": 1,
+      "elapsed_s": 27340.2
+    },
+    {
+      "gen": 1,
+      "best_bal_acc": 0.6266835806909714,
+      "best_fitness": 0.5376835806909714,
+      "best_gates": 22,
+      "best_params": 78,
+      "best_layers": 1,
+      "elapsed_s": 38517.2
+    },
+    {
+      "gen": 2,
+      "best_bal_acc": 0.6023861957898216,
+      "best_fitness": 0.5413861957898216,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 44360.3
+    },
+    {
+      "gen": 3,
+      "best_bal_acc": 0.6023861957898216,
+      "best_fitness": 0.5413861957898216,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 53473.8
+    },
+    {
+      "gen": 4,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 59661.9
+    },
+    {
+      "gen": 5,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 67102.8
+    },
+    {
+      "gen": 6,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 74233.5
+    },
+    {
+      "gen": 7,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 82037.1
+    },
+    {
+      "gen": 8,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 87744.4
+    },
+    {
+      "gen": 9,
+      "best_bal_acc": 0.6210678655998512,
+      "best_fitness": 0.5600678655998512,
+      "best_gates": 22,
+      "best_params": 50,
+      "best_layers": 1,
+      "elapsed_s": 97180.9
+    }
+  ],
+  "finalists": [
+    {
+      "bal_acc": 0.6131449995823216,
+      "fitness": 0.5521449995823215,
+      "gates": 22,
+      "params": 50,
+      "summary": "1L [8\u21924] U_13 | 50 params | 22 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_13",
+            "pattern": "brick",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          }
+        ]
+      }
+    },
+    {
+      "bal_acc": 0.632082672831534,
+      "fitness": 0.549082672831534,
+      "gates": 26,
+      "params": 70,
+      "summary": "2L [8\u21924\u21924] U_14+U_5 | 70 params | 26 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_14",
+            "pattern": "brick",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          },
+          {
+            "conv": "U_5",
+            "pattern": "linear",
+            "pool": 0,
+            "pool_type": "pool_U"
+          }
+        ]
+      }
+    },
+    {
+      "bal_acc": 0.6087335614848248,
+      "fitness": 0.5477335614848249,
+      "gates": 22,
+      "params": 50,
+      "summary": "1L [8\u21924] U_SO4 | 50 params | 22 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_SO4",
+            "pattern": "brick",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          }
+        ]
+      }
+    },
+    {
+      "bal_acc": 0.6430344799061367,
+      "fitness": 0.5450344799061367,
+      "gates": 32,
+      "params": 82,
+      "summary": "3L [8\u21924\u21924\u21924] U_SO4+U_15+U_5 | 82 params | 32 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_SO4",
+            "pattern": "brick",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          },
+          {
+            "conv": "U_15",
+            "pattern": "brick",
+            "pool": 0,
+            "pool_type": "pool_ansatz"
+          },
+          {
+            "conv": "U_5",
+            "pattern": "linear",
+            "pool": 0,
+            "pool_type": "pool_U"
+          }
+        ]
+      }
+    },
+    {
+      "bal_acc": 0.6112258206580046,
+      "fitness": 0.5402258206580046,
+      "gates": 26,
+      "params": 58,
+      "summary": "2L [8\u21928\u21924] U_9+U_SO4 | 58 params | 26 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_9",
+            "pattern": "linear",
+            "pool": 0,
+            "pool_type": "pool_U"
+          },
+          {
+            "conv": "U_SO4",
+            "pattern": "brick",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          }
+        ]
+      }
+    },
+    {
+      "bal_acc": 0.6421614925772356,
+      "fitness": 0.5371614925772357,
+      "gates": 34,
+      "params": 88,
+      "summary": "3L [8\u21924\u21924\u21924] U_SO4+U_15+U_5 | 88 params | 34 2q",
+      "genome": {
+        "n_qubits": 8,
+        "layers": [
+          {
+            "conv": "U_SO4",
+            "pattern": "ring",
+            "pool": 1,
+            "pool_type": "pool_ansatz"
+          },
+          {
+            "conv": "U_15",
+            "pattern": "brick",
+            "pool": 0,
+            "pool_type": "pool_ansatz"
+          },
+          {
+            "conv": "U_5",
+            "pattern": "linear",
+            "pool": 0,
+            "pool_type": "pool_U"
+          }
+        ]
+      }
+    }
+  ],
+  "winner": {
+    "n_qubits": 8,
+    "layers": [
+      {
+        "conv": "U_13",
+        "pattern": "brick",
+        "pool": 1,
+        "pool_type": "pool_ansatz"
+      }
+    ]
+  },
+  "winner_bal_acc": 0.6131449995823216
+}

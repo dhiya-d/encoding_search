@@ -1,0 +1,86 @@
+{
+  "dataset": "breastmnist",
+  "mode": "uncentered",
+  "centered": false,
+  "whitened": false,
+  "genome": [
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 3,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CZ_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 0
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    },
+    {
+      "kind": "ent",
+      "gate": "CNOT_ring",
+      "stride": 1,
+      "step": 2,
+      "offset": 1
+    },
+    {
+      "kind": "rot",
+      "gate": "RY"
+    }
+  ],
+  "gate_count": 24,
+  "holdout_fidelity": 0.979285119436959,
+  "holdout_retention": 0.9476587849711077,
+  "holdout_auc": 0.7069939024390244,
+  "holdout_bal_acc": 0.6792682926829267,
+  "holdout_ceiling_auc": 0.7460426829268293,
+  "objective": "fidelity",
+  "selection_rule": "cheapest within 0.01 of best fidelity (0.987)"
+}

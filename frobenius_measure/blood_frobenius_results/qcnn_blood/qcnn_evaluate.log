@@ -1,0 +1,20 @@
+  seed 0: test bal_acc = 0.6107
+  seed 1: test bal_acc = 0.5910
+  seed 2: test bal_acc = 0.6260
+  seed 3: test bal_acc = 0.6166
+  seed 4: test bal_acc = 0.6217
+
+====================================================================
+ genome  : 1L [8→4] U_13 | 50 params | 22 2q
+ encoder : layers=31 params=146 2q=45 (cry=18)
+ data    : none | 8 classes | chance = 0.125
+--------------------------------------------------------------------
+  QCNN TEST balanced accuracy : 0.6132 +/- 0.0122 (n=5)
+  per-class recall (seed 0)   : [0.533, 0.548, 0.566, 0.342, 0.724, 0.539, 0.679, 0.955]
+  linear probe on same states : 0.6794
+  linear probe on raw targets : 0.6160
+--------------------------------------------------------------------
+  vs chance                   : +0.4882
+  vs linear-on-encoded-states : -0.0662   below
+  vs linear-on-raw-targets    : -0.0028   below
+====================================================================

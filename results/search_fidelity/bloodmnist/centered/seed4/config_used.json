@@ -1,0 +1,58 @@
+{
+  "CROSSOVER_RATE": 0.5,
+  "CV_FOLDS": 5,
+  "DATA_ROOT": "data",
+  "ENTANGLERS": [
+    "CNOT_ring",
+    "CZ_ring"
+  ],
+  "FIT_LR": 0.15,
+  "FIT_RESTARTS": 1,
+  "FIT_STEPS": 100,
+  "INIT_MAX_BLOCKS": 5,
+  "MAX_BLOCKS": 8,
+  "MAX_TWO_QUBIT_GATES": 64,
+  "MIN_BLOCKS": 1,
+  "MUTATION_RATE": 0.9,
+  "N_GENERATIONS": 15,
+  "N_WORKERS": null,
+  "OBJECTIVE": "fidelity",
+  "OFFSETS": [
+    0,
+    1
+  ],
+  "OUT_ROOT": "experiments_fid_seed4",
+  "POP_SIZE": 24,
+  "ROT_GATES": [
+    "RY"
+  ],
+  "RUNS": [
+    [
+      "bloodmnist",
+      "centered"
+    ],
+    [
+      "breastmnist",
+      "uncentered"
+    ]
+  ],
+  "SEARCH_N_IMAGES": 400,
+  "SEED": 4,
+  "STEPS": [
+    1,
+    2
+  ],
+  "STRIDES": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "SVM_C_GRID": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "TOURNAMENT_K": 2
+}
